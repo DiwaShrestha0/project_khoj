@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Khoj",
+  "version": "0.1.0",
+  "description": "Check the credibility of news articles and social posts.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Khoj"
+  }
+}
